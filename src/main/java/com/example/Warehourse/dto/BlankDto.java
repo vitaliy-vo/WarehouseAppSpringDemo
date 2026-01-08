@@ -1,8 +1,6 @@
 package com.example.Warehourse.dto;
 
-import com.example.Warehourse.infrastructure.entity.WarehouseEntity;
-import jakarta.persistence.*;
-import jakarta.validation.constraints.NotNull;
+import com.example.Warehourse.dal.repository.entity.WarehouseEntity;
 import lombok.*;
 
 @Setter

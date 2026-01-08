@@ -1,10 +1,11 @@
 package com.example.Warehourse.dal.repository;
 
-import com.example.Warehourse.infrastructure.entity.WarehouseEntity;
+import com.example.Warehourse.dal.repository.entity.WarehouseEntity;
 import org.springframework.data.jpa.repository.JpaRepository;
 import org.springframework.data.jpa.repository.Query;
 
 import java.util.List;
+import java.util.Optional;
 
 public interface WarehouseRepository extends JpaRepository<WarehouseEntity, Long> {
 
@@ -15,4 +16,5 @@ public interface WarehouseRepository extends JpaRepository<WarehouseEntity, Long
     long getActive();
 
 
+    WarehouseEntity findWarehouseEntitiesById(Long id);
 }

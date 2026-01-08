@@ -1,6 +1,6 @@
 package com.example.Warehourse.dal.repository;
 
-import com.example.Warehourse.infrastructure.entity.UserEntity;
+import com.example.Warehourse.dal.repository.entity.UserEntity;
 import org.springframework.data.jpa.repository.JpaRepository;
 import org.springframework.stereotype.Repository;
 

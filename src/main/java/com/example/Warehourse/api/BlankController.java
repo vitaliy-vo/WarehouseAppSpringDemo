@@ -1,7 +1,7 @@
 package com.example.Warehourse.api;
 
 import com.example.Warehourse.dto.BlankDto;
-import com.example.Warehourse.infrastructure.entity.BlankEntity;
+import com.example.Warehourse.dal.repository.entity.BlankEntity;
 import com.example.Warehourse.mapper.BlankMapper;
 import com.example.Warehourse.service.BlankService;
 import jakarta.validation.Valid;
@@ -14,7 +14,6 @@ import org.springframework.web.bind.annotation.*;
 import org.springframework.web.server.ResponseStatusException;
 
 import java.util.List;
-import java.util.stream.Collectors;
 
 @RestController
 @RequestMapping("/api/blanks")

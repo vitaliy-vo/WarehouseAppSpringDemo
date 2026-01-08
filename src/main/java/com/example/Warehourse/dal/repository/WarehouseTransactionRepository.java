@@ -1,6 +1,6 @@
 package com.example.Warehourse.dal.repository;
 
-import com.example.Warehourse.infrastructure.entity.WarehouseTransactionEntity;
+import com.example.Warehourse.dal.repository.entity.WarehouseTransactionEntity;
 import org.springframework.data.jpa.repository.JpaRepository;
 
 import java.time.LocalDateTime;

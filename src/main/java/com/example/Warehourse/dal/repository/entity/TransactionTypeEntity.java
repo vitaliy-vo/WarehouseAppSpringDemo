@@ -1,4 +1,4 @@
-package com.example.Warehourse.infrastructure.entity;
+package com.example.Warehourse.dal.repository.entity;
 
 import jakarta.persistence.*;
 import lombok.Getter;

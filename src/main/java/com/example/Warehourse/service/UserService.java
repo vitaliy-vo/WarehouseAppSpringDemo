@@ -1,7 +1,7 @@
 package com.example.Warehourse.service;
 
 import com.example.Warehourse.dal.repository.UserRepository;
-import com.example.Warehourse.infrastructure.entity.UserEntity;
+import com.example.Warehourse.dal.repository.entity.UserEntity;
 import org.springframework.beans.factory.annotation.Autowired;
 import org.springframework.stereotype.Service;
 

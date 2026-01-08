@@ -2,7 +2,7 @@ package com.example.Warehourse.mapper;
 
 
 import com.example.Warehourse.dto.BlankDto;
-import com.example.Warehourse.infrastructure.entity.BlankEntity;
+import com.example.Warehourse.dal.repository.entity.BlankEntity;
 import org.mapstruct.Mapper;
 import org.mapstruct.MappingConstants;
 

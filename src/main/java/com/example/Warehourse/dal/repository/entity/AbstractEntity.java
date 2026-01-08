@@ -1,4 +1,4 @@
-package com.example.Warehourse.infrastructure.entity;
+package com.example.Warehourse.dal.repository.entity;
 
 import lombok.Getter;
 import lombok.Setter;
@@ -11,5 +11,5 @@ import java.time.LocalDateTime;
 public abstract class AbstractEntity {
 
     @CreatedDate
-    private LocalDateTime createdAt;
+    private LocalDateTime createdAt=LocalDateTime.now();
 }
